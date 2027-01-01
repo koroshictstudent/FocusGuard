@@ -2,7 +2,7 @@
 
 **Free Android app for managing smartphone use and supporting digital self-control.**
 
-**Current Version:** 0.9.0  
+**Current Version:** 0.12.0  
 **Developer:** KoroshICTStudent  
 **Requirements:** Android 8.0 or later
 
@@ -18,16 +18,18 @@ FocusGuard helps users manage smartphone usage through scheduled restrictions, d
 - Multilingual user interface
 - Built-in Help and instructions
 
-## 🆕 What's New in v0.9.0?
+## Changes since 0.9.0
 
-- Improved screen layout around Android system bars
-- Apps with existing restrictions now appear first
-- New Help screen with detailed explanations
-- Interface and localization improvements
+- Set a work-hours limit of 1–60 minutes for one app from the searchable app list. Choose a preset, use the slider, or type the number. Selecting a different app returns the previous one to the shared limit.
+- See daily usage and remaining work time together in minutes, percentages and color bars. The balance refreshes every 30 seconds while the screen is open.
+- Parents can enable one extra work-time pass per day. The custom limit plus the pass can reach 60 minutes. Daily and bedtime restrictions still apply.
+- Updated the Persian interface, typography and layouts for compact and landscape screens.
+- Upgrading from an intermediate build returns an exempt app to the shared limit and reduces custom limits above 60 minutes to 60.
+
 
 ## 📥 Download
 
-**[Download FocusGuard v0.9.0 for Android](https://github.com/koroshictstudent/FocusGuard/releases/download/v0.9.0/FocusGuard-v0.9.0-KoroshICTStudent.apk)**
+**[Download FocusGuard v0.12.0](https://github.com/koroshictstudent/FocusGuard/releases/download/v0.12.0/FocusGuard-0.12.0-KoroshSF.apk)**
 
 [View all releases](https://github.com/koroshictstudent/FocusGuard/releases)
 
@@ -55,13 +57,9 @@ These videos introduce the app's features; they are not installation tutorials.
 
 ## 🔒 Security and Verification
 
-**SHA-256 — FocusGuard v0.9.0**
+**SHA-256 for v0.12.0**
 
-`a280dea19c2d7dcbc19bf54d7e21a96df0dd5c633079a488e4b1b7a7fc291f6c`
-
-[View the VirusTotal Security Report](https://www.virustotal.com/gui/file/a280dea19c2d7dcbc19bf54d7e21a96df0dd5c633079a488e4b1b7a7fc291f6c)
-
-Antivirus results are provided for transparency and do not guarantee complete security.
+`ad870143023fdc8f0dcea22fba670967255b2a7523ad1a62e8a3eb9152d238c6`
 
 ## ❤️ Support Development
 
